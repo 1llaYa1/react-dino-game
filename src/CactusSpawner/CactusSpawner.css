@@ -1,0 +1,49 @@
+.cactus {
+    animation: moveCacti var(--animation-duration);
+    animation-iteration-count: 1;
+    animation-timing-function: linear;
+    animation-play-state: var(--animation-state);
+    width: 0;
+}
+.grid-col-double {
+    display: grid;
+    height: 100%;
+    width: 0;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1fr;
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+    align-items: end;
+}
+.grid-col-triple {
+    display: grid;
+    height: 100%;
+    width: 0;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr;
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+    align-items: end;
+}
+.grid-col {
+    width: 0;
+    height: 100%;
+    display: grid;
+    align-items: end;
+}
+.flex-row {
+    width: 0;
+    height: 100%;
+    display: inline-flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+@keyframes moveCacti {
+    0% {
+        transform: translateX(0vw);
+    }
+    100% {
+        transform: translateX(-100vw);
+    }
+}

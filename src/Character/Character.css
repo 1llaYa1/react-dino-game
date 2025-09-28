@@ -1,0 +1,36 @@
+#character {
+    float: left;
+    height: 3rem;
+    width: 3rem;
+    background-color: rgba(0, 200, 255, 0);
+    background-image: url('../assets/dino.png');
+    background-position: center center;
+    background-size: 95%;
+    image-rendering: pixelated;
+    background-repeat: no-repeat;
+}
+
+.jump {
+    animation-name: jumpAnimation;
+    animation-duration: var(--jump-duration);
+    animation-iteration-count: 1;    
+    animation-timing-function: linear;
+    animation-play-state: var(--animation-state);
+}
+
+@keyframes jumpAnimation {
+    0% {
+        transform: translateY(0rem);
+        animation-timing-function: cubic-bezier(0.33333, 0.66667, 0.66667, 1);
+    }
+    30% {
+        transform: translateY(var(--jump-height));
+    }
+    70% {
+        transform: translateY(var(--jump-height));
+        animation-timing-function: cubic-bezier(0.33333, 0, 0.66667, 0.33333)
+    }
+    100% {
+        transform: translateY(0rem);
+    }
+}

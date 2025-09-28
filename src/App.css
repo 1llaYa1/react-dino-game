@@ -1,0 +1,74 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.overlay {
+  position: absolute;
+  top: 45vh;
+  align-self: center;
+}
+
+.game-field-container {
+  display: grid;
+  flex-wrap: wrap;
+  column-gap: 5.16rem;
+  row-gap: 2rem;
+}
+
+.game-field {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-size: 1.5em;
+  padding: 0.5rem;
+  width: 80vw;
+  height: 50vh;
+  border: 0.1em solid rgba(255, 255, 255, 0.87);
+  border-radius: 8px;
+}
+
+.game-field-row {
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  width: 100%;
+  height: 80%;
+  box-shadow: 0px 10px 10px -12px rgba(255, 255, 255, 0.63);
+}
+
+.game-field-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  margin-left: 4rem;
+  height: 100%;
+}
+
+.game-field p {
+  margin: 0 0 0.5rem;
+}
+
+.game-data {
+  font-size: 2rem;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.game-field-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-field-footer button {
+  font-size: 2em;
+  padding: 0.5rem;
+  width: 10rem;
+  margin-right: 0.5rem;
+}

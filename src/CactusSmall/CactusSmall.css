@@ -1,0 +1,9 @@
+.small {
+    background-image: url('../assets/cactus_small.png');
+    background-position: center center;
+    background-size: 95%;
+    image-rendering: pixelated;
+    background-repeat: no-repeat;
+    height: 3rem;
+    width: 3rem;
+}

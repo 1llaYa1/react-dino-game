@@ -1,0 +1,9 @@
+.tall {
+    background-image: url('../assets/cactus_tall.png');
+    background-position: center center;
+    background-size: 95%;
+    image-rendering: pixelated;
+    background-repeat: no-repeat;
+    height: 5rem;
+    width: 3rem;
+}
